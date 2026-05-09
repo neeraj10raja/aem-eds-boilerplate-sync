@@ -1,0 +1,21 @@
+{
+  "upstream_repo": "adobe/aem-boilerplate",
+  "upstream_branch": "main",
+  "auto_overwrite_files": [
+    "scripts/aem.js"
+  ],
+  "tracked_files": [
+    ".eslintrc.js",
+    ".stylelintrc.json",
+    "404.html",
+    "head.html",
+    "scripts/scripts.js",
+    "scripts/delayed.js",
+    "blocks/header/header.js",
+    "blocks/header/header.css",
+    "blocks/footer/footer.js",
+    "blocks/footer/footer.css"
+  ],
+  "ai_summary_enabled": true,
+  "model": "gpt-4o"
+}

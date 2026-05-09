@@ -1,0 +1,20 @@
+{
+  "name": "aem-eds-boilerplate-sync",
+  "version": "0.1.0",
+  "description": "Dependabot-style sync agent for Adobe AEM Edge Delivery boilerplate forks.",
+  "type": "module",
+  "main": "boilerplate-sync/index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "eslint boilerplate-sync scripts test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.29.1"
+  }
+}
